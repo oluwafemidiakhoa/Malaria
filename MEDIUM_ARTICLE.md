@@ -1,5 +1,9 @@
 # Nigerian Researcher Builds an Energy-Efficient AI That Detects Malaria on a Single GPU
 
+> **Correction, 1 January 2027.** The accuracy figures in this article (93.94%, 94.3% and the 94.63% peak) are validation results on images, not diagnostic accuracy. The evidence currently available does not include a clinical study. The 85% and 88% energy savings were calculated from the share of samples skipped, not measured, and I withdraw them. This is an image-classification experiment. Do not use it to diagnose or screen anyone.
+>
+> The original text is kept below as a historical record.
+
 ## How one developer turned a global health challenge into a breakthrough using adaptive sparse training
 
 ![AI-Powered Malaria Detection](https://via.placeholder.com/1200x600/667eea/ffffff?text=AI+Malaria+Detection)
