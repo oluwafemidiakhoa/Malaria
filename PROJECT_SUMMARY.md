@@ -1,5 +1,9 @@
 # 🌿 Energy-Efficient Malaria Diagnostic AI - Project Summary
 
+> **Correction, 1 January 2027.** I withdraw the phrase "95–97% diagnostic accuracy". The saved training log available today peaks at 94.6% on validation images, and the available evidence does not include a clinical study. Energy savings were calculated from the share of samples skipped, not measured. This is an image-classification experiment. Do not use it to diagnose or screen anyone.
+>
+> The original text is kept below as a historical record.
+
 ## 🎯 Project at a Glance
 
 **What**: AI system that detects malaria from microscopy images with 60-90% less energy than traditional training
